@@ -56,11 +56,11 @@
     "vitest": "^3.0.0"
   },
   "dependencies": {
-    "@commander-js/extra-typings": "^14.0.0",
+    "@commander-js/extra-typings": "^15.0.0",
     "@iarna/rtf-to-html": "^1.1.0",
     "@mozilla/readability": "^0.6.0",
     "@truto/turndown-plugin-gfm": "^1.0.2",
-    "commander": "^14.0.2",
+    "commander": "^15.0.0",
     "dompurify": "^3.3.1",
     "is-html": "^3.2.0",
     "linkedom": "^0.18.12",
